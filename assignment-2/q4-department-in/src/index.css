@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef3f8;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 50px 25px;
+  text-align: center;
+}
+
+.page h1 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 34px;
+}
+
+.subtitle {
+  margin-top: 8px;
+  color: #6b7280;
+}
+
+.department-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.department-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.department-icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.department-card h2 {
+  min-height: 65px;
+  font-size: 20px;
+  color: #1f2937;
+}
+
+.department-details {
+  margin-top: 25px;
+  text-align: left;
+}
+
+.department-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px;
+  margin-top: 10px;
+  background: #f7f9fc;
+  border-radius: 8px;
+}
+
+.department-details span {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.department-details strong {
+  color: #1f2937;
+}

@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef3f8;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 50px 25px;
+}
+
+.page > h1 {
+  text-align: center;
+  margin: 0;
+  color: #1f2937;
+  font-size: 34px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #6b7280;
+  margin: 10px 0 40px;
+}
+
+.resources-container {
+  max-width: 1050px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.resource-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.resource-icon {
+  font-size: 38px;
+}
+
+.resource-card h2 {
+  color: #1f2937;
+  margin: 15px 0 20px;
+}
+
+.resource-card ol {
+  padding-left: 25px;
+  color: #4b5563;
+}
+
+.resource-card li {
+  padding: 9px 0;
+  line-height: 1.4;
+}
+
+@media (max-width: 800px) {
+  .resources-container {
+    grid-template-columns: 1fr;
+  }
+}
