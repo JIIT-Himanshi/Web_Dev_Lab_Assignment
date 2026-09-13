@@ -1,16 +1,47 @@
-# React + Vite
+# Assignment 7 - Student Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Full Stack Development - Web Lab
 
-Currently, two official plugins are available:
+### Objective
+To develop a React application for managing student records using the `useState` hook.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Features
+- Add a new student
+- Enter Student Name, Roll Number, and Course
+- Display student records in a table
+- Edit existing student details
+- Delete student records
+- Display total number of students
+- Generate a unique ID for each student
+- Basic validation for empty fields
 
-## React Compiler
+### Concepts Used
+- React Functional Components
+- useState Hook
+- Event Handling
+- Form Handling
+- Controlled Components
+- Array `map()` and `filter()`
+- Conditional Rendering
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Technologies Used
+- React.js
+- JavaScript
+- HTML
+- CSS
 
-## Expanding the ESLint configuration
+### How to Run
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Install dependencies:
+
+   npm install
+
+2. Start the development server:
+
+   npm run dev
+
+3. Open the local URL displayed in the terminal.
+
+### Assignment
+Full Stack Development - Web Lab  
+Assignment 7 - Student Management System
